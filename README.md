@@ -10,6 +10,12 @@ This project connects two datasets from a single Excel source — **Listings** a
 
 ---
 
+## 📸 Dashboard Preview
+
+![Dashboard Preview](https://github.com/SahaAkash-Me/Tableau-Mini-Project-Dashboard-For-AIR_BNB-/blob/main/Image/Dashboard.png?raw=true)
+
+---
+
 ## 📁 Files
 
 | File | Description |
@@ -23,7 +29,7 @@ This project connects two datasets from a single Excel source — **Listings** a
 
 ## 🔗 Data Model
 
-**Source:** `Tableau Full Project Data (Air BNB).xlsx`
+**Source:** `Tableau Full Project.xlsx`
 
 **Join Type:** Inner Join
 
@@ -82,7 +88,7 @@ Listings (id) ──INNER JOIN── Calendar (listing_id)
 ## 🚀 How to Open
 
 1. Clone or download this repository.
-2. Place `Tableau Full Project Data (Air BNB)` in an accessible local folder.
+2. Place `Tableau Full Project.xlsx` in an accessible local folder.
 3. Open `Tableau_Mini_Project_UsingInner_Join.twb` in **Tableau Desktop**.
 4. When prompted, re-direct the data source to your local copy of the Excel file.
 5. All sheets and the Final Dashboard will load automatically.
